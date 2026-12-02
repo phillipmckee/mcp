@@ -26,6 +26,8 @@ This repo distributes the Zapier MCP plugin, the part that lives in your AI clie
 ## What's in this repo
 
 - **[`plugins/zapier/`](./plugins/zapier/)**: the plugin that onboards you to Zapier MCP and supercharges your experience
+- **[`plugins/zapier-home-services/`](./plugins/zapier-home-services/)**: job skills for home service and contracting businesses (Jobber, Housecall Pro, ServiceTitan), on the same Zapier MCP server
+- **[`plugins/zapier-sales/`](./plugins/zapier-sales/)**: job skills for sales reps and teams (Follow Up Boss, Pipedrive, Salesforce, HubSpot), on the same Zapier MCP server
 
 ## Getting started
 

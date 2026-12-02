@@ -1,0 +1,39 @@
+{
+  "name": "zapier-home-services",
+  "displayName": "Zapier for Home Services",
+  "version": "0.1.0",
+  "description": "Run the office side of a home service business with Jobber, Housecall Pro and ServiceTitan: answer new leads, chase open estimates, text appointment reminders and get more Google reviews. Works through Zapier with JobNimbus, ServiceM8, Workiz, CompanyCam and QuickBooks Online, plus leads from Yelp, Angi, Thumbtack, CallRail and Facebook Lead Ads. Built for plumbing, HVAC, roofing, electrical, cleaning and landscaping companies. Do it once from a chat or keep it running as an automation.",
+  "author": {
+    "name": "Zapier",
+    "email": "support@zapier.com"
+  },
+  "homepage": "https://zapier.com/mcp",
+  "repository": "https://github.com/zapier/mcp",
+  "privacyPolicyUrl": "https://zapier.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "home-services",
+    "field-service",
+    "contractors",
+    "jobber",
+    "housecall-pro",
+    "servicetitan",
+    "jobnimbus",
+    "servicem8",
+    "companycam",
+    "yelp",
+    "angi",
+    "thumbtack",
+    "plumbing",
+    "hvac",
+    "roofing",
+    "electrical",
+    "landscaping",
+    "google-reviews",
+    "appointment-reminders",
+    "automation"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "icon": "./assets/icon.png"
+}
