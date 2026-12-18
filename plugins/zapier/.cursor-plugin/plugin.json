@@ -1,8 +1,8 @@
 {
   "name": "zapier",
   "displayName": "Zapier",
-  "version": "1.1.0",
-  "description": "Automate workflows across 10,000+ apps. Run one-off actions or build automations with triggers and actions for Facebook Lead Ads, Typeform, LinkedIn, Instagram, YouTube, Google Ads, Telegram, webhooks.",
+  "version": "1.1.1",
+  "description": "Automate workflows across 10,000+ apps. Run one-off actions or build automations with triggers and actions for Facebook Lead Ads, Typeform, LinkedIn, Instagram, YouTube, Google Ads, Telegram, webhooks. Tool calls are free until Jan 5, 2027. Free and trial plans: 250 calls a day.",
   "author": {
     "name": "Zapier",
     "email": "support@zapier.com"
